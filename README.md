@@ -11,9 +11,9 @@ A custom theme for Better Lyrics that makes the boring square album cover into a
 
 ## Preview
 
-![Preview](1.png)
-![Preview](2.png)
-![Preview](3.png)
+![Preview](images/1.png)
+![Preview](images/2.png)
+![Preview](images/3.png)
 
 [![Installs](https://img.shields.io/endpoint?url=https://better-lyrics-themes-api.boidu.dev/api/badge/spinning-record)](https://github.com/Xtremerspro/Better-Lyrics-Spinning-Album)
 
